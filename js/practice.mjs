@@ -159,14 +159,16 @@ $('board').addEventListener('click', event => {
   } else if (result !== 'ignored') {
     cell.classList.add('done');
     cell.disabled = true;
-    $('round-message').textContent = t.incorrect.replace('{n}', round.next);
     if (priorState === 'ready') tick();
     if (result === 'complete') complete();
-    else if (event.detail === 0) {
-      const cells = [...$('board').children];
-      const index = cells.indexOf(cell);
-      const next = [...cells.slice(index + 1), ...cells.slice(0, index)].find(button => !button.disabled);
-      next?.focus({ preventScroll: true });
+    else {
+      $('round-message').textContent = t.incorrect.replace('{n}', round.next);
+      if (event.detail === 0) {
+        const cells = [...$('board').children];
+        const index = cells.indexOf(cell);
+        const next = [...cells.slice(index + 1), ...cells.slice(0, index)].find(button => !button.disabled);
+        next?.focus({ preventScroll: true });
+      }
     }
   }
   updateStats();
@@ -205,6 +207,8 @@ $('practice').addEventListener('studio:navigate', ({ detail }) => {
   if (detail.view === 'practice' && detail.size && detail.size !== data.size) {
     data.size = detail.size;
     restart();
+  } else if (detail.view === 'print') {
+    printSize = detail.size || data.size;
   }
   setView(detail.view);
   const target = detail.view === 'print' ? $('tab-print') : $('board').querySelector('button:not(:disabled)') || $('tab-practice');
