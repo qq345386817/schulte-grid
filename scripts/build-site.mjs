@@ -6,7 +6,7 @@ import { buildTokens } from './design-tokens.mjs';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const origin = 'https://schulte-grid.luopeike.com';
 const appUrl = 'https://apps.apple.com/app/id6547865783';
-const languages = { en: 'English', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文', ja: '日本語', ko: '한국어', de: 'Deutsch', fr: 'Français', es: 'Español' };
+const languages = { en: 'English', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文', ja: '日本語', ko: '한국어', de: 'Deutsch', fr: 'Français', es: 'Español', ru: 'Русский', pl: 'Polski', tr: 'Türkçe' };
 const themes = ['system', 'paper', 'mint', 'sand', 'night', 'ink'];
 const escape = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');

@@ -1,15 +1,17 @@
-export const contentUpdated = '2026-11-27';
+export const contentUpdated = '2026-12-14';
 
 export const experienceLabels = {
   en: 'Browser demo', 'zh-Hans': '网页版体验', 'zh-Hant': '網頁版體驗',
   ja: 'ウェブ版の体験', ko: '웹 체험판', de: 'Web-Demo',
-  fr: 'Démo web', es: 'Demo web'
+  fr: 'Démo web', es: 'Demo web',
+  ru: 'Веб-демо', pl: 'Demo w przeglądarce', tr: 'Web demosu'
 };
 
 export const availabilityLabels = {
   en: ['Included', 'Not included'], 'zh-Hans': ['支持', '不支持'], 'zh-Hant': ['支援', '不支援'],
   ja: ['対応', '非対応'], ko: ['지원', '미지원'], de: ['Enthalten', 'Nicht enthalten'],
-  fr: ['Inclus', 'Non inclus'], es: ['Incluido', 'No incluido']
+  fr: ['Inclus', 'Non inclus'], es: ['Incluido', 'No incluido'],
+  ru: ['Доступно', 'Нет'], pl: ['Dostępne', 'Brak'], tr: ['Dahil', 'Dahil değil']
 };
 
 export const uiKeys = ["practice","history","print","theme","system","paper","mint","sand","night","ink","time","next","mistakes","restart","pause","resume","ready","paused","incorrect","complete","again","daily","bests","app","appText","download","local","size","sheets","refresh","printNow","sheet","name","paperTime","preview","noscript"];
@@ -17,7 +19,8 @@ export const uiKeys = ["practice","history","print","theme","system","paper","mi
 export const loadingLabels = {
   en: 'Loading practice…', 'zh-Hans': '正在加载练习…', 'zh-Hant': '正在載入練習…',
   ja: '練習を読み込み中…', ko: '연습 불러오는 중…', de: 'Übung wird geladen…',
-  fr: 'Chargement de l’exercice…', es: 'Cargando la práctica…'
+  fr: 'Chargement de l’exercice…', es: 'Cargando la práctica…',
+  ru: 'Загрузка тренировки…', pl: 'Ładowanie treningu…', tr: 'Alıştırma yükleniyor…'
 };
 
 export const retryLabels = {
@@ -28,7 +31,10 @@ export const retryLabels = {
   ko: ['불러오는 데 시간이 걸리고 있습니다.', '다시 불러오기'],
   de: ['Das Laden dauert länger als erwartet.', 'Neu laden'],
   fr: ['Le chargement prend plus de temps que prévu.', 'Recharger'],
-  es: ['La carga está tardando más de lo esperado.', 'Recargar']
+  es: ['La carga está tardando más de lo esperado.', 'Recargar'],
+  ru: ['Загрузка занимает больше времени, чем обычно.', 'Обновить'],
+  pl: ['Ładowanie trwa dłużej niż zwykle.', 'Odśwież'],
+  tr: ['Yükleme beklenenden uzun sürüyor.', 'Yeniden yükle']
 };
 
 export const locales = {
@@ -885,6 +891,327 @@ export const locales = {
         desc: 'Practica al instante en el navegador o lleva tu historial de 100 rondas, objetivos diarios y sincronización iCloud opcional (v1.6.0+) a iPhone, iPad y Mac.',
         primary: 'Descargar en App Store',
         secondary: 'Volver a la tabla'
+      }
+    }
+  },
+  ru: {
+    brand: 'Таблицы Шульте', title: 'Таблицы Шульте онлайн | Бесплатный тренажёр и печать A4',
+    description: 'Тренируйтесь с бесплатными таблицами Шульте онлайн от 3×3 до 6×6 с таймером и печатью листов A4 / PDF. Веб-демо не сохраняет историю; для прогресса и рекордов используйте приложение Apple.',
+    intro: 'Бесплатные таблицы Шульте онлайн с таймером и листами A4 для печати. Только демо — история не сохраняется.',
+    nav: ['Тренировка', 'Справка', 'Поддержка', 'Приватность', 'Язык'],
+    heading: 'Онлайн-тренажёр таблиц Шульте',
+    overview: 'Таблица Шульте — это квадратная сетка со случайно расположенными числами. Находите их по порядку от 1 до 9, 16, 25 или 36. Пробуйте сетки 3×3, 4×4, 5×5 и 6×6, точный таймер и печать листов A4 бесплатно, без регистрации и скачивания. Сайт работает как веб-демо и не сохраняет историю; для постоянных записей и дневных целей используйте приложение для iPhone, iPad и Mac.',
+    faq: [
+      ['Как работает таймер таблицы Шульте онлайн?', 'Таймер запускается при правильном нажатии на 1 и останавливается на последнем числе. Ошибочные нажатия фиксируются как ошибки и не продвигают порядок. Пауза скрывает числа и исключает время перерыва из результата. Сравнивайте время на одном размере сетки.'],
+      ['Какой размер таблицы Шульте выбрать?', 'В сетке 3×3 — 9 чисел, в 4×4 — 16, в классической 5×5 — 25, а в 6×6 — 36 чисел. Начните с меньшего размера для разминки и переходите к более крупным сеткам для более долгого зрительного поиска.'],
+      ['Можно ли бесплатно распечатать таблицы Шульте или сохранить в PDF?', 'Да. Откройте вкладку «Печать», выберите размер сетки и от 1 до 20 листов, затем нажмите «Печать / PDF». На каждом листе — уникальная раскладка на белой бумаге A4, даже в тёмной теме. Чтобы получить файл, выберите «Сохранить как PDF» в окне печати браузера.'],
+      ['Сохраняет ли сайт мои результаты тренировок?', 'Нет. В памяти страницы хранится только текущий раунд. При запуске нового раунда, обновлении или закрытии страницы он сбрасывается. История, настройки и цели не записываются в хранилище браузера и не отправляются на сервер. Ранее сохранённые веб-записи старой версии удаляются при открытии страницы.'],
+      ['Чем сайт отличается от приложения Таблицы Шульте?', 'Сайт подходит для быстрой пробы и печати листов A4. Приложение для iPhone, iPad и Mac локально хранит последние 100 результатов, отслеживает дневные цели и рекорды по размерам. Начиная с версии 1.6.0 доступна опциональная синхронизация iCloud на устройствах с одним Аккаунтом Apple. Более ранние версии хранят данные только локально; актуальную версию уточняйте в App Store. Таблицы Шульте — упражнение на зрительный поиск, а не медицинская диагностика или гарантия когнитивного эффекта.']
+    ],
+    faqHeading: 'Частые вопросы о таблицах Шульте', links: ['Что такое таблица Шульте? (EN)', 'Печатные таблицы Шульте (EN)', 'Приложение для Apple (EN)'],
+    ui: ["Тренировка","История","Печать","Тема","Системная","Классическая бумага","Мягкая мята","Тёплый песок","Ночной фокус","Тушь","Время","Далее","Ошибки","Новый раунд","Пауза","Продолжить","Готово","На паузе","Далее: {n}","Раунд завершён","Ещё раз","Ежедневная практика","Рекорды по размерам","Приложение Таблицы Шульте","Сохраняйте историю тренировок, дневные цели и прогресс в приложении для iPhone, iPad и Mac.","Скачать приложение","Только демо. Текущий раунд не сохраняется и сбрасывается при новом запуске, обновлении или выходе.","Сетка","Листов","Новые листы","Печать / PDF","Лист","Имя","Время","Предпросмотр A4","Включите JavaScript для интерактивной тренировки и генерации листов. Руководства ниже остаются доступны."],
+    landing: {
+      navAnchors: ['Возможности', 'Печать', 'Вопросы'],
+      hero: {
+        badge: 'iPhone · iPad · Mac и бесплатное веб-демо',
+        headline: 'Спокойный фокус — одно число за другим.',
+        subhead: 'Тренируйте зрительный поиск на таблицах Шульте от 3×3 до 6×6 с точным таймером, мягкими бумажными темами и белыми листами A4 для печати — прямо в браузере, без аккаунта.',
+        ctaPrimary: 'Начать демо 5×5',
+        ctaSecondary: 'Скачать для Apple',
+        pills: ['Бесплатное веб-демо', 'Без истории и трекинга', 'Белые листы A4 / PDF']
+      },
+      studio: {
+        demoBtn: 'Демо-скан',
+        demoStop: 'Стоп демо',
+        demoStatus: 'Показ траектории взгляда — нажмите 1 в любой момент, чтобы начать свой раунд.',
+        fixation: 'Точка в центре',
+        progress: 'Прогресс',
+        sheetStack: 'Готово уникальных листов: {n}'
+      },
+      steps: {
+        eyebrow: 'Как это работает',
+        heading: 'Три шага, чтобы вернуть ясность внимания',
+        items: [
+          ['Удерживайте взгляд в центре', 'Смотрите спокойно ближе к середине сетки, не прыгая глазами по каждой клетке.'],
+          ['Ищите числа от 1 до 25', 'Используйте периферическое зрение, чтобы находить следующее число. Таймер стартует при нажатии на 1.'],
+          ['Сравнивайте и повторяйте', 'Сверяйте время в рамках одного размера сетки или печатайте белые листы A4 для занятий без экрана.']
+        ]
+      },
+      bento: {
+        eyebrow: 'Создано для спокойной практики',
+        heading: 'Лаконично снаружи. Удобно для ежедневного ритма.',
+        native: {
+          tag: 'iPhone · iPad · Mac',
+          title: 'Храните историю тренировок в приложении Apple',
+          desc: 'Сохраняйте последние 100 результатов на устройстве, отслеживайте дневные цели, серии дней и личные рекорды по каждому размеру. В версии 1.6.0+ добавлена опциональная синхронизация iCloud на одном Аккаунте Apple.',
+          syncBadge: 'Опциональный iCloud (v1.6.0+)',
+          mockBest: 'Рекорд (5×5)',
+          mockDaily: 'Ежедневная практика',
+          mockStreak: '3 дня подряд',
+          mockTabs: ['Сетка', 'История', 'Настройки']
+        },
+        themes: {
+          tag: '6 спокойных тем',
+          title: 'Мягкая бумажная палитра днём и ночью',
+          desc: 'Переключайтесь между Системной, Классической бумагой, Мягкой мятой, Тёплым песком, Ночным фокусом и Тушью прямо здесь.'
+        },
+        print: {
+          tag: 'A4 и PDF',
+          title: 'Листы без экрана в один клик',
+          desc: 'Создавайте от 1 до 20 неповторяющихся случайных таблиц на белой бумаге A4 — даже если браузер в тёмном режиме.',
+          action: 'Открыть печать A4'
+        },
+        privacy: {
+          tag: 'Приватность по умолчанию',
+          title: 'Без аккаунтов. Без слежки.',
+          desc: 'Веб-демо живёт только в памяти вкладки и очищается при обновлении. Никакой аналитики, cookies и записей в хранилище.'
+        }
+      },
+      useCases: {
+        eyebrow: 'Когда тренироваться',
+        heading: 'Короткие зрительные разминки для реального дня',
+        items: [
+          ['zap', 'Перед глубокой работой', 'Два спокойных раунда 5×5 собирают внимание перед письмом, дизайном или кодом.'],
+          ['book-open', 'Разминка перед чтением', 'Активируйте периферическое зрение перед сложными текстами, книгами и учёбой.'],
+          ['coffee', 'Осознанная пауза на 2 мин', 'Перезагрузите фокус коротким раундом с таймером вместо бесконечной ленты.'],
+          ['printer', 'Для класса и рабочего стола', 'Печатайте чистые белые PDF формата A4 с уникальными сетками для занятий офлайн.']
+        ]
+      },
+      compare: {
+        eyebrow: 'Веб-демо и приложение Apple',
+        heading: 'Попробуйте бесплатно здесь. Закрепите привычку в приложении.',
+        webTitle: 'Веб-демо',
+        webNote: 'Бесплатно в браузере · Только в памяти',
+        appTitle: 'Приложение Таблицы Шульте',
+        appNote: 'iPhone, iPad и Mac · App Store',
+        rows: [
+          ['Сетки от 3×3 до 6×6 с таймером и паузой', true, true],
+          ['6 спокойных тем и белая печать A4 / PDF', true, true],
+          ['Локальное хранение последних 100 результатов', false, true],
+          ['Дневные цели и серии дней практики', false, true],
+          ['Личный рекорд по каждому размеру сетки', false, true],
+          ['Опциональная синхронизация iCloud (v1.6.0+)', false, true]
+        ]
+      },
+      finalCta: {
+        title: 'Готовы к более спокойному ритму концентрации?',
+        desc: 'Запускайте быстрый раунд в браузере в любой момент или ведите историю 100 раундов, дневные цели и опциональный iCloud (v1.6.0+) на iPhone, iPad и Mac.',
+        primary: 'Скачать в App Store',
+        secondary: 'Вернуться к таблице'
+      }
+    }
+  },
+  pl: {
+    brand: 'Tablice Schultego', title: 'Tablice Schultego online | Darmowy stoper i arkusze A4 do druku',
+    description: 'Ćwicz za darmo z tablicami Schultego online od 3×3 do 6×6 ze stoperem i arkuszami A4 do druku. Demo w przeglądarce nie zapisuje historii; użyj aplikacji Apple, aby śledzić postępy.',
+    intro: 'Darmowe tablice Schultego online ze stoperem i arkuszami A4 do druku. Tylko demo — bez zapisu historii.',
+    nav: ['Trening', 'Pomoc', 'Wsparcie', 'Prywatność', 'Język'],
+    heading: 'Trening tablic Schultego online',
+    overview: 'Tablica Schultego to kwadratowa siatka z losowo rozmieszczonymi liczbami. Wyszukuj je rosnąco od 1 do 9, 16, 25 lub 36. Wypróbuj siatki 3×3, 4×4, 5×5 i 6×6, precyzyjny stoper oraz arkusze A4 do druku za darmo, bez konta i pobierania. Ta strona działa jako demo i nie zapisuje historii; stałe wyniki i dzienne cele znajdziesz w aplikacji na iPhone’a, iPada i Maca.',
+    faq: [
+      ['Jak działa stoper tablicy Schultego online?', 'Stoper uruchamia się po poprawnym kliknięciu 1 i zatrzymuje na ostatniej liczbie. Błędne kliknięcia liczą się jako pomyłki i nie przesuwają kolejności. Pauza ukrywa liczby i wyłącza czas przerwy z wyniku. Porównuj wyniki w ramach tego samego rozmiaru siatki.'],
+      ['Jaki rozmiar tablicy Schultego wybrać?', 'Siatka 3×3 ma 9 liczb, 4×4 ma 16, klasyczna 5×5 ma 25, a 6×6 ma 36 liczb. Zacznij od mniejszej tablicy na rozgrzewkę, a potem przejdź do większej, gdy chcesz dłuższego ćwiczenia przeszukiwania wzrokowego.'],
+      ['Czy mogę za darmo wydrukować tablice Schultego lub zapisać je jako PDF?', 'Tak. Otwórz zakładkę Drukuj, wybierz rozmiar siatki oraz od 1 do 20 arkuszy, a następnie uruchom drukowanie. Każdy arkusz ma inne ułożenie liczb na białej kartce A4, nawet w trybie ciemnym. Wybierz „Zapisz jako PDF” w oknie drukowania przeglądarki.'],
+      ['Czy strona zapisuje moje wyniki treningów?', 'Nie. W pamięci strony przechowywana jest wyłącznie bieżąca runda. Nowa runda, odświeżenie lub zamknięcie karty ją usuwa. Historia, ustawienia i cele nie są zapisywane w przeglądarce ani na serwerze. Wcześniej zapisane dane starej wersji strony są usuwane przy otwarciu.'],
+      ['Czym strona różni się od aplikacji Tablice Schultego?', 'Strona służy do szybkiego sprawdzenia i drukowania arkuszy A4. Aplikacja na iPhone’a, iPada i Maca zapisuje lokalnie ostatnie 100 wyników oraz oferuje dzienne cele i postępy. Wersja 1.6.0 dodaje opcjonalną synchronizację iCloud na urządzeniach z tym samym kontem Apple. Starsze wersje zapisują dane wyłącznie lokalnie; aktualną wersję sprawdź w App Store. Tablice Schultego to ćwiczenie uwagi wzrokowej, nie badanie medyczne ani gwarancja poprawy zdolności poznawczych.']
+    ],
+    faqHeading: 'Najczęstsze pytania o tablice Schultego', links: ['Czym jest tablica Schultego? (EN)', 'Tablice Schultego do druku (EN)', 'Aplikacja na urządzenia Apple (EN)'],
+    ui: ["Trening","Historia","Drukuj","Motyw","Systemowy","Klasyczny papier","Miętowy spokój","Ciepły piasek","Nocne skupienie","Tusz","Czas","Następna","Błędy","Nowa runda","Pauza","Wznów","Gotowy","Wstrzymano","Następna: {n}","Runda ukończona","Ćwicz ponownie","Codzienny trening","Najlepsze wg rozmiaru","Aplikacja Tablice Schultego","Zapisuj historię treningów, dzienne cele i postępy w aplikacji na iPhone’a, iPada i Maca.","Pobierz aplikację","Tylko demo. Ta runda nie jest zapisywana i znika po restarcie, odświeżeniu lub opuszczeniu strony.","Siatka","Arkusze","Nowe arkusze","Drukuj / PDF","Arkusz","Imię","Czas","Podgląd A4","Włącz JavaScript, aby trenować i generować arkusze. Poradniki poniżej pozostają dostępne."],
+    landing: {
+      navAnchors: ['Funkcje', 'Drukuj', 'FAQ'],
+      hero: {
+        badge: 'iPhone · iPad · Mac i darmowe demo web',
+        headline: 'Spokojne skupienie, jedna liczba naraz.',
+        subhead: 'Trenuj przeszukiwanie wzrokowe na tablicach Schultego od 3×3 do 6×6 z dokładnym stoperem, papierowymi motywami i białymi arkuszami A4 — w przeglądarce, bez konta.',
+        ctaPrimary: 'Uruchom demo 5×5',
+        ctaSecondary: 'Pobierz aplikację Apple',
+        pills: ['Darmowe demo web', 'Bez zapisu i śledzenia', 'Białe arkusze A4 / PDF']
+      },
+      studio: {
+        demoBtn: 'Podgląd skanu',
+        demoStop: 'Zatrzymaj podgląd',
+        demoStatus: 'Podgląd ścieżki skanowania — kliknij 1 w dowolnej chwili, aby zacząć rundę.',
+        fixation: 'Punkt środkowy',
+        progress: 'Postęp',
+        sheetStack: 'Gotowe unikalne arkusze: {n}'
+      },
+      steps: {
+        eyebrow: 'Jak to działa',
+        heading: 'Trzy kroki do spokojnego skupienia',
+        items: [
+          ['Oprzyj wzrok w środku', 'Utrzymuj oczy spokojnie w pobliżu centrum zamiast skakać pole po polu.'],
+          ['Znajdź liczby od 1 do 25', 'Wykorzystaj widzenie peryferyjne, aby wypatrzyć kolejną liczbę. Czas rusza po kliknięciu 1.'],
+          ['Zmierz, odetchnij, powtórz', 'Porównuj czasy w tym samym rozmiarze siatki lub wydrukuj białe arkusze A4 bez ekranu.']
+        ]
+      },
+      bento: {
+        eyebrow: 'Stworzone dla spokojnego treningu',
+        heading: 'Minimalistyczne z zewnątrz. Gotowe na codzienny rytm.',
+        native: {
+          tag: 'iPhone · iPad · Mac',
+          title: 'Zachowaj historię treningów w aplikacji Apple',
+          desc: 'Zapisuj lokalnie ostatnie 100 wyników, śledź dzienne cele i serie dni oraz sprawdzaj rekordy dla każdego rozmiaru. Wersja 1.6.0+ dodaje opcjonalną synchronizację iCloud w ramach tego samego konta Apple.',
+          syncBadge: 'Opcjonalny iCloud (v1.6.0+)',
+          mockBest: 'Rekord (5×5)',
+          mockDaily: 'Codzienny trening',
+          mockStreak: '3 dni z rzędu',
+          mockTabs: ['Siatka', 'Historia', 'Ustawienia']
+        },
+        themes: {
+          tag: '6 spokojnych motywów',
+          title: 'Faktura papieru na dzień i na noc',
+          desc: 'Przełączaj między motywem Systemowym, Klasycznym papierem, Miętowym spokojem, Ciepłym piaskiem, Nocnym skupieniem i Tuszem.'
+        },
+        print: {
+          tag: 'A4 i PDF',
+          title: 'Arkusze bez ekranu jednym kliknięciem',
+          desc: 'Wygeneruj od 1 do 20 unikalnych losowych arkuszy na czystym białym papierze A4 — nawet przeglądając w trybie ciemnym.',
+          action: 'Otwórz studio druku'
+        },
+        privacy: {
+          tag: 'Prywatność w standardzie',
+          title: 'Zero kont. Zero śledzenia.',
+          desc: 'Demo w przeglądarce działa wyłącznie w pamięci karty i czyści wynik po odświeżeniu. Bez analityki, plików cookie i zapisu danych.'
+        }
+      },
+      useCases: {
+        eyebrow: 'Kiedy ćwiczyć',
+        heading: 'Krótkie ćwiczenia wzrokowe na każdy dzień',
+        items: [
+          ['zap', 'Przed głęboką pracą', 'Dwie spokojne rundy 5×5 porządkują uwagę przed pisaniem, projektowaniem lub kodowaniem.'],
+          ['book-open', 'Rozgrzewka przed czytaniem', 'Pobudź widzenie peryferyjne przed długimi tekstami, książkami i nauką.'],
+          ['coffee', 'Świadoma przerwa 2 min', 'Zresetuj uwagę jedną rundą ze stoperem zamiast bezwiednego przewijania ekranu.'],
+          ['printer', 'Klasa i biurko na papierze', 'Eksportuj czyste białe pliki PDF A4 z unikalnymi układami do ćwiczeń offline.']
+        ]
+      },
+      compare: {
+        eyebrow: 'Demo web vs aplikacja Apple',
+        heading: 'Przetestuj za darmo tutaj. Zbuduj nawyk w aplikacji.',
+        webTitle: 'Demo w przeglądarce',
+        webNote: 'Darmowe w przeglądarce · Tylko w pamięci',
+        appTitle: 'Aplikacja Tablice Schultego',
+        appNote: 'iPhone, iPad i Mac · App Store',
+        rows: [
+          ['Siatki od 3×3 do 6×6 ze stoperem i pauzą', true, true],
+          ['6 spokojnych motywów i biały druk A4 / PDF', true, true],
+          ['Lokalny zapis ostatnich 100 wyników treningów', false, true],
+          ['Dzienne cele treningowe i serie dni', false, true],
+          ['Śledzenie rekordu dla każdego rozmiaru siatki', false, true],
+          ['Opcjonalna synchronizacja iCloud (v1.6.0+)', false, true]
+        ]
+      },
+      finalCta: {
+        title: 'Gotowy na spokojniejszy rytm koncentracji?',
+        desc: 'Rozegraj szybką rundę w przeglądarce w dowolnym momencie albo korzystaj z historii 100 rund, dziennych celów i opcjonalnego iCloud (v1.6.0+) na iPhonie, iPadzie i Macu.',
+        primary: 'Pobierz w App Store',
+        secondary: 'Wróć do tablicy'
+      }
+    }
+  },
+  tr: {
+    brand: 'Schulte Tablosu', title: 'Online Schulte Tablosu | Ücretsiz Zamanlayıcı ve A4 Yazdırılabilir Sayfalar',
+    description: 'Zamanlayıcı ve yazdırılabilir A4 çalışma sayfalarıyla 3×3’ten 6×6’ya kadar ücretsiz online Schulte tablolarını deneyin. Web demosu geçmişi kaydetmez; ilerlemenizi saklamak için Apple uygulamasını kullanın.',
+    intro: 'Zamanlayıcı ve yazdırılabilir A4 sayfalarla ücretsiz online Schulte tabloları. Yalnızca demo; geçmiş kaydedilmez.',
+    nav: ['Alıştırma', 'Yardım', 'Destek', 'Gizlilik', 'Dil'],
+    heading: 'Online Schulte tablosu alıştırması',
+    overview: 'Schulte tablosu, karışık sayıların yer aldığı kare bir ızgaradır. Sayıları 1’den 9, 16, 25 veya 36’ya kadar sırayla bulun. Hesap oluşturmadan ve indirmeden 3×3, 4×4, 5×5 ve 6×6 tabloları, zamanlayıcıyı ve yazdırılabilir A4 alıştırma kağıtlarını ücretsiz deneyin. Bu web sitesi bir demodur ve geçmişi kaydetmez; düzenli kayıtlar ve günlük hedefler için iPhone, iPad ve Mac uygulamasını kullanın.',
+    faq: [
+      ['Online Schulte tablosu zamanlayıcısı nasıl çalışır?', 'Zamanlayıcı 1 sayısını doğru seçtiğinizde başlar ve son sayıda durur. Yanlış seçimler hata olarak sayılır ve sırayı ilerletmez. Duraklatma sayıları gizler ve bekleme süresini sonuca katmaz. Sonuçları aynı tablo boyutu içinde karşılaştırın.'],
+      ['Hangi Schulte tablosu boyutunu seçmeliyim?', '3×3 tabloda 9 sayı, 4×4’te 16 sayı, klasik 5×5’te 25 sayı ve 6×6’da 36 sayı vardır. Isınmak için küçük bir tabloyla başlayın, daha uzun bir görsel tarama egzersizi için daha büyük boyutlara geçin.'],
+      ['Ücretsiz Schulte tabloları yazdırabilir veya PDF olarak kaydedebilir miyim?', 'Evet. Yazdır sekmesini açın, tablo boyutunu ve 1 ile 20 arasında sayfa adedini seçip yazdırın. Koyu modda bile her sayfa beyaz A4 kağıda farklı bir dizilimle hazırlanır. PDF indirmek için tarayıcınızın yazdırma penceresinde PDF olarak kaydet seçeneğini seçin.'],
+      ['Web sitesi alıştırma sonuçlarımı kaydediyor mu?', 'Hayır. Yalnızca mevcut tur sayfa belleğinde tutulur. Yeni bir tura başlamak, sayfayı yenilemek veya ayrılmak sonucu temizler. Alıştırma geçmişi, tercihler ve hedefler tarayıcı depolamasına veya sunucuya kaydedilmez. Eski web sürümünün kaydettiği kayıtlar bu sürüm açıldığında silinir.'],
+      ['Web sitesi ile Schulte Tablosu uygulaması arasındaki fark nedir?', 'Web sitesi hızlı deneme ve yazdırılabilir A4 sayfalar sunar. iPhone, iPad ve Mac uygulaması son 100 alıştırma sonucunu aygıtta saklar, günlük hedefler ve ilerleme takibi sağlar. 1.6.0 sürümü, aynı Apple Hesabı’yla giriş yapılan aygıtlarda isteğe bağlı iCloud eşzamanlama ekler. Önceki sürümler yalnızca yerel kayıt tutar; güncel sürüm için App Store’u kontrol edin. Schulte tabloları bir görsel tarama alıştırmasıdır; tıbbi bir değerlendirme veya bilişsel gelişim garantisi değildir.']
+    ],
+    faqHeading: 'Schulte tablosu hakkında sık sorulanlar', links: ['Schulte tablosu nedir? (EN)', 'Yazdırılabilir Schulte tabloları (EN)', 'Apple aygıtları için Schulte Tablosu (EN)'],
+    ui: ["Alıştırma","Geçmiş","Yazdır","Tema","Sistem","Klasik kağıt","Yumuşak nane","Sıcak kum","Gece odağı","Mürekkep","Süre","Sıradaki","Hata","Yeni tur","Duraklat","Devam et","Hazır","Duraklatıldı","Sıradaki: {n}","Tur tamamlandı","Tekrar çalış","Günlük alıştırma","Boyuta göre en iyi","Schulte Tablosu uygulaması","Alıştırma geçmişinizi, günlük hedeflerinizi ve ilerlemenizi iPhone, iPad ve Mac uygulamasında saklayın.","Uygulamayı indir","Yalnızca demo. Bu tur kaydedilmez; yeniden başlattığınızda, yenilediğinizde veya ayrıldığınızda silinir.","Tablo","Sayfa sayısı","Yeni sayfalar","Yazdır / PDF","Sayfa","Ad","Süre","A4 önizleme","Alıştırma yapmak ve sayfa oluşturmak için JavaScript’i etkinleştirin. Aşağıdaki rehberler erişilebilir kalır."],
+    landing: {
+      navAnchors: ['Özellikler', 'Yazdır', 'SSS'],
+      hero: {
+        badge: 'iPhone · iPad · Mac ve Ücretsiz Web Demosu',
+        headline: 'Sakin odaklanma, tek seferde bir sayı.',
+        subhead: 'Hesap gerektirmeden tarayıcınızda 3×3’ten 6×6’ya kadar Schulte tabloları, hassas zamanlayıcı, yumuşak kağıt temaları ve temiz A4 yazdırma sayfalarıyla görsel tarama çalışın.',
+        ctaPrimary: '5×5 demoyu başlat',
+        ctaSecondary: 'Apple uygulamasını indir',
+        pills: ['Ücretsiz web demosu', 'Geçmiş kaydı ve takip yok', 'Beyaz A4 / PDF sayfaları']
+      },
+      studio: {
+        demoBtn: 'Tarama demosu',
+        demoStop: 'Demoyu durdur',
+        demoStatus: 'Rehberli tarama önizlemesi — kendi turunuzu başlatmak için istediğiniz zaman 1’e dokunun.',
+        fixation: 'Merkez noktası',
+        progress: 'İlerleme',
+        sheetStack: '{n} benzersiz sayfa hazır'
+      },
+      steps: {
+        eyebrow: 'Nasıl çalışır',
+        heading: 'Dikkatinizi toparlamak için üç adım',
+        items: [
+          ['Bakışınızı merkeze yerleştirin', 'Kare kare zıplamak yerine gözlerinizi tablonun ortasına yakın sabit tutun.'],
+          ['1’den 25’e sırayla bulun', 'Sıradaki sayıyı görmek için çevresel görüşünüzü kullanın. 1’e dokunduğunuz anda süre başlar.'],
+          ['Ölçün, nefes alın, tekrarlayın', 'Aynı tablo boyutundaki turlarınızı karşılaştırın veya ekransız çalışma için beyaz A4 sayfalar yazdırın.']
+        ]
+      },
+      bento: {
+        eyebrow: 'Sakin çalışma için tasarlandı',
+        heading: 'Yüzeyde yalın. Günlük ritim için güçlü.',
+        native: {
+          tag: 'iPhone · iPad · Mac',
+          title: 'Alıştırma geçmişinizi Apple uygulamasında tutun',
+          desc: 'Son 100 alıştırma sonucunuzu yerel olarak kaydedin, günlük hedefler ile serileri izleyin ve her boyut için en iyi sürenizi görün. 1.6.0+ sürümü aynı Apple Hesabı’yla isteğe bağlı iCloud eşzamanlama sunar.',
+          syncBadge: 'İsteğe bağlı iCloud (v1.6.0+)',
+          mockBest: 'En İyi (5×5)',
+          mockDaily: 'Günlük Alıştırma',
+          mockStreak: '3 günlük seri',
+          mockTabs: ['Tablo', 'Geçmiş', 'Ayarlar']
+        },
+        themes: {
+          tag: '6 sakin tema',
+          title: 'Gece gündüz kağıt yumuşaklığında yüzeyler',
+          desc: 'Sistem, Klasik kağıt, Yumuşak nane, Sıcak kum, Gece odağı ve Mürekkep temalarını hemen buradan deneyin.'
+        },
+        print: {
+          tag: 'A4 ve PDF',
+          title: 'Tek tıkla ekransız çalışma sayfaları',
+          desc: 'Koyu modda geziniyor olsanız bile temiz beyaz A4 kağıda 1 ile 20 arasında benzersiz rastgele tablo üretin.',
+          action: 'Yazdırma alanını aç'
+        },
+        privacy: {
+          tag: 'Tasarım gereği gizli',
+          title: 'Hesap yok. İzleme yok.',
+          desc: 'Web demosu yalnızca sayfa belleğinde çalışır ve yenilemede sıfırlanır. Analitik, çerez veya depolama yazımı yoktur.'
+        }
+      },
+      useCases: {
+        eyebrow: 'Ne zaman çalışmalı',
+        heading: 'Gerçek günlere sığan kısa görsel egzersizler',
+        items: [
+          ['zap', 'Derin çalışma öncesi', 'Yazmaya, tasarıma veya kodlamaya başlamadan önce iki sakin 5×5 tur zihni toparlar.'],
+          ['book-open', 'Okuma ve sınav ısınması', 'Yoğun metinler, kitaplar veya hızlı okuma çalışması öncesinde çevresel görüşü harekete geçirin.'],
+          ['coffee', 'Bilinçli 2 dakikalık mola', 'Amaçsız kaydırma yerine zamanlı bir Schulte turuyla dikkatinizi tazeleyin.'],
+          ['printer', 'Sınıf ve masa üstü baskı', 'Çevrimdışı veya grup çalışmaları için her biri farklı temiz beyaz A4 PDF’ler dışa aktarın.']
+        ]
+      },
+      compare: {
+        eyebrow: 'Web demosu ve Apple uygulaması',
+        heading: 'Burada ücretsiz deneyin. Alışkanlığı uygulamada kurun.',
+        webTitle: 'Web Demosu',
+        webNote: 'Her tarayıcıda ücretsiz · Yalnızca bellek',
+        appTitle: 'Schulte Tablosu Uygulaması',
+        appNote: 'iPhone, iPad ve Mac · App Store',
+        rows: [
+          ['3×3 – 6×6 zamanlı tablolar ve duraklatma', true, true],
+          ['6 sakin tema ve beyaz A4 / PDF yazdırma', true, true],
+          ['Son 100 alıştırma sonucunu yerel saklama', false, true],
+          ['Günlük alıştırma hedefleri ve seri takibi', false, true],
+          ['Tablo boyutuna göre en iyi süre takibi', false, true],
+          ['Aygıtlar arası isteğe bağlı iCloud (v1.6.0+)', false, true]
+        ]
+      },
+      finalCta: {
+        title: 'Daha sakin bir odaklanma rutinine hazır mısınız?',
+        desc: 'Tarayıcınızda istediğiniz an hızlı bir tur yapın ya da iPhone, iPad ve Mac’te 100 turluk geçmiş, günlük hedefler ve isteğe bağlı iCloud (v1.6.0+) ile devam edin.',
+        primary: 'App Store’dan İndir',
+        secondary: 'Canlı tabloya dön'
       }
     }
   }
