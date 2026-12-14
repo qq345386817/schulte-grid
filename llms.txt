@@ -18,6 +18,9 @@ The companion Apple app offers native daily practice, selectable grids, themes, 
 - [German overview](https://schulte-grid.luopeike.com/de/index.md): Localized features and questions.
 - [French overview](https://schulte-grid.luopeike.com/fr/index.md): Localized features and questions.
 - [Spanish overview](https://schulte-grid.luopeike.com/es/index.md): Localized features and questions.
+- [Russian overview](https://schulte-grid.luopeike.com/ru/index.md): Localized features and questions.
+- [Polish overview](https://schulte-grid.luopeike.com/pl/index.md): Localized features and questions.
+- [Turkish overview](https://schulte-grid.luopeike.com/tr/index.md): Localized features and questions.
 
 ## Optional
 
